@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-10",
+ "updated": "2026-11-18",
  "note": "Posting moved off Metricool: schedule each post on its own platform (Meta Business Suite, TikTok Studio, YouTube Studio). Pinterest is paused while the account appeal is reviewed.",
  "posts": [
   {
@@ -528,6 +528,461 @@
      "value": "https://links.rodneytheraindrop.com/?src=tiktok"
     }
    ]
+  },
+  {
+   "id": "w3-pb-1",
+   "date": "2026-11-19",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "A book where your child is the star",
+   "file": "15-personalised-book.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-15-personalised-book.jpg",
+   "instagram": "Imagine their face when they see their own name in a real storybook 📚✨\nRodney's personalised book takes your child on a Big World Adventure, with their name all the way through. Digital or printed hardback.\nMake one: link in bio 🎁\n\n#rodneytheraindrop #christmasgiftsforkids #stockingfillers #toddlergifts #kidsbooks #earlyyears #ukmums #learningthroughplay",
+   "facebook": "Imagine their face when they see their own name in a real storybook 📚✨\nRodney's personalised book takes your child on a Big World Adventure, with their name all the way through. Digital or printed hardback.\nMake one at rodneytheraindrop.com 🎁",
+   "note": "Facebook: plain website name only, no clickable link (2 link posts a month limit)."
+  },
+  {
+   "id": "w3-tt-1",
+   "date": "2026-11-19",
+   "time": "19:30",
+   "kind": "Video",
+   "networks": [
+    "TikTok"
+   ],
+   "title": "New here? Meet Rodney",
+   "file": "tt-1-meet-rodney.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - TikTok",
+   "thumb": "thumbs/tt-1-meet-rodney.jpg",
+   "tiktok": "New here? Meet Rodney the Raindrop 💧 Drip, drip, DROP! #rodneytheraindrop #kidsvideos #toddlerlearning #preschool #watercycle"
+  },
+  {
+   "id": "w3-reel-a",
+   "date": "2026-11-20",
+   "time": "19:30",
+   "kind": "Reel",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Meet Rodney (for new followers)",
+   "file": "reel-A-meet-rodney.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/reel-A-meet-rodney.jpg",
+   "instagram": "Hello to all our new friends! 👋💧\nThis is Rodney: a little raindrop who travels the world on the water cycle, meeting animals and visiting famous places. Gentle, ad-free learning for ages 2–6.\nFree games and Rodney TV: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Hello to all our new friends! 👋💧\nThis is Rodney: a little raindrop who travels the world on the water cycle, meeting animals and visiting famous places. Gentle, ad-free learning for ages 2–6.\nPlay free: search \"Rodney the Raindrop\" 💧",
+   "note": "Use Create reel (not Create post) in Meta Business Suite. No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-cb1",
+   "date": "2026-11-21",
+   "time": "09:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Stocking filler: colouring book",
+   "file": "12-colouring-book-1.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-12-colouring-book-1.jpg",
+   "instagram": "Little stocking filler idea 🎄🖍️\nRodney's Animals Around the World colouring book: big, simple pictures that small hands can colour, with a fun fact about every animal.\nOn Amazon: link in bio\n\n#rodneytheraindrop #christmasgiftsforkids #stockingfillers #toddlergifts #kidsbooks #earlyyears #ukmums #learningthroughplay",
+   "facebook": "Little stocking filler idea 🎄🖍️\nRodney's Animals Around the World colouring book: big, simple pictures that small hands can colour, with a fun fact about every animal.\nOn Amazon: search \"Rodney the Raindrop colouring book\" 📦",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-bed-story",
+   "date": "2026-11-22",
+   "time": "19:00",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Sunday wind-down",
+   "file": "10-bedtime-story.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-10-bedtime-story.jpg",
+   "instagram": "Sunday evening wind-down 🌙\nBath, pyjamas, teeth, story… Rodney's Bedtime Routine Kit turns the steps into stickers and stars, so bedtime feels like a game, not a battle.\nOn Etsy: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Sunday evening wind-down 🌙\nBath, pyjamas, teeth, story… Rodney's Bedtime Routine Kit turns the steps into stickers and stars, so bedtime feels like a game, not a battle.\nFind it on Etsy: search \"RodneyTheRaindrop\" 🛍️",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-tt-3",
+   "date": "2026-11-22",
+   "time": "10:00",
+   "kind": "Video",
+   "networks": [
+    "TikTok"
+   ],
+   "title": "Table Mountain adventure",
+   "file": "tt-3-table-mountain.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - TikTok",
+   "thumb": "thumbs/tt-3-table-mountain.jpg",
+   "tiktok": "Rodney visits Table Mountain in South Africa ⛰️ Can you spot the dassie? #rodneytheraindrop #kidsvideos #southafrica #toddlerlearning #preschool"
+  },
+  {
+   "id": "w3-passport",
+   "date": "2026-11-23",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Rodney's World Passport",
+   "file": "11-world-passport.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-11-world-passport.jpg",
+   "instagram": "Where will your little explorer go first? 🌍🛂\nRodney's World Passport: a stamp and a sticker for every country they visit with Rodney. A lovely way to make the big world feel small.\nOn Etsy: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Where will your little explorer go first? 🌍🛂\nRodney's World Passport: a stamp and a sticker for every country they visit with Rodney. A lovely way to make the big world feel small.\nFind it on Etsy: search \"RodneyTheRaindrop\" 🛍️",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-water",
+   "date": "2026-11-24",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Rainy day? Talk about the water cycle",
+   "file": "02-water-cycle.jpg",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/02-water-cycle.jpg",
+   "instagram": "Rainy outside? Perfect! ☔\nAsk your little one: where does the rain come from? Rodney's answer: the sun warms the sea, water floats up, makes clouds, and falls back down as rain. Then it all starts again 🔁\nMore water-cycle fun: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Rainy outside? Perfect! ☔\nAsk your little one: where does the rain come from? Rodney's answer: the sun warms the sea, water floats up, makes clouds, and falls back down as rain. Then it all starts again 🔁",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-book1",
+   "date": "2026-11-25",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Christmas gift idea: the storybook",
+   "file": "14-storybook-table-mountain.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-14-storybook-table-mountain.jpg",
+   "instagram": "Gift idea for little readers 🎁📖\nRodney Goes to Table Mountain: a picture book adventure with animals, a bit of science and lots of fun. Paperback and Kindle.\nOn Amazon: link in bio\n\n#rodneytheraindrop #christmasgiftsforkids #stockingfillers #toddlergifts #kidsbooks #earlyyears #ukmums #learningthroughplay",
+   "facebook": "Gift idea for little readers 🎁📖\nRodney Goes to Table Mountain: a picture book adventure with animals, a bit of science and lots of fun. Paperback and Kindle.\nOn Amazon: search \"Rodney Goes to Table Mountain\" 📦",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-tt-4",
+   "date": "2026-11-25",
+   "time": "19:30",
+   "kind": "Video",
+   "networks": [
+    "TikTok"
+   ],
+   "title": "Activity packs",
+   "file": "tt-4-activity-packs.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - TikTok",
+   "thumb": "thumbs/tt-4-activity-packs.jpg",
+   "tiktok": "Rainy day sorted ☔ Rodney's printable activity packs for little explorers #rodneytheraindrop #toddleractivities #printables #preschoolactivities #momtok"
+  },
+  {
+   "id": "w3-japan",
+   "date": "2026-11-26",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Country spotlight: Japan",
+   "file": "07-japan-pack.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-07-japan-pack.jpg",
+   "instagram": "Konnichiwa! 🇯🇵\nThis week Rodney is in Japan: cherry blossoms, snow monkeys and Mount Fuji. Our Japan activity pack has colouring, matching and counting for ages 2–6.\nOn Etsy: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Konnichiwa! 🇯🇵\nThis week Rodney is in Japan: cherry blossoms, snow monkeys and Mount Fuji. Our Japan activity pack has colouring, matching and counting for ages 2–6.\nFind it on Etsy: search \"RodneyTheRaindrop\" 🛍️",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-pb-2",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Personalised book: order early",
+   "file": "15-personalised-book.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-15-personalised-book.jpg",
+   "instagram": "Planning Christmas presents? 🎄\nA storybook with your child's own name in it is a gift they'll keep for years. Choose digital (instant) or a printed hardback, and order the hardback in good time for Christmas 📦\nMake one: link in bio\n\n#rodneytheraindrop #christmasgiftsforkids #stockingfillers #toddlergifts #kidsbooks #earlyyears #ukmums #learningthroughplay",
+   "facebook": "Planning Christmas presents? 🎄\nA storybook with your child's own name in it is a gift they'll keep for years. Choose digital (instant) or a printed hardback, and order the hardback in good time for Christmas 📦\nMake one at rodneytheraindrop.com",
+   "note": "Facebook: plain website name only, no clickable link (2 link posts a month limit)."
+  },
+  {
+   "id": "w3-cb2",
+   "date": "2026-11-28",
+   "time": "09:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Colouring book 2",
+   "file": "13-colouring-book-2.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-13-colouring-book-2.jpg",
+   "instagram": "Weekend colouring club 🖍️\nMore animals from around the world in Rodney's second colouring book. Which animal would your child colour first? 🦒🐧🐨\nOn Amazon: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Weekend colouring club 🖍️\nMore animals from around the world in Rodney's second colouring book. Which animal would your child colour first? 🦒🐧🐨\nOn Amazon: search \"Rodney the Raindrop colouring book\" 📦",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-tt-5",
+   "date": "2026-11-28",
+   "time": "10:00",
+   "kind": "Video",
+   "networks": [
+    "TikTok"
+   ],
+   "title": "Rodney in London",
+   "file": "tt-5-london.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - TikTok",
+   "thumb": "thumbs/tt-5-london.jpg",
+   "tiktok": "Rodney goes to London 🇬🇧 Big Ben, red buses and a very rainy day ☔ #rodneytheraindrop #kidsvideos #london #toddlerlearning #preschool"
+  },
+  {
+   "id": "w3-bedkit",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Bedtime Routine Kit",
+   "file": "09-bedtime-routine-kit.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-09-bedtime-routine-kit.jpg",
+   "instagram": "Darker evenings, sleepier children? 🌙\nRodney's Bedtime Routine Kit: a chart, step stickers and reward stars to make bedtime calm and predictable. Print at home tonight.\nOn Etsy: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Darker evenings, sleepier children? 🌙\nRodney's Bedtime Routine Kit: a chart, step stickers and reward stars to make bedtime calm and predictable. Print at home tonight.\nFind it on Etsy: search \"RodneyTheRaindrop\" 🛍️",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-feel",
+   "date": "2026-11-30",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "How are you feeling today?",
+   "file": "04-feelings.jpg",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/04-feelings.jpg",
+   "instagram": "How are you feeling today? 😊😢😠😴\nRodney has lots of feelings too. Ask your little one to point to the Rodney that looks like them, then chat about why. A tiny daily habit that builds big words for feelings 💙\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "How are you feeling today? 😊😢😠😴\nRodney has lots of feelings too. Ask your little one to point to the Rodney that looks like them, then chat about why. A tiny daily habit that builds big words for feelings 💙",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-xmas",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "December is here!",
+   "file": "09-christmas.jpg",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/09-christmas.jpg",
+   "instagram": "December is here! 🎄✨\nRodney is counting down the sleeps. What's your family's favourite Christmas tradition? 👇\nRodney's printable Christmas wrapping paper: link in bio 🎁\n\n#rodneytheraindrop #christmasgiftsforkids #stockingfillers #toddlergifts #kidsbooks #earlyyears #ukmums #learningthroughplay",
+   "facebook": "December is here! 🎄✨\nRodney is counting down the sleeps. What's your family's favourite Christmas tradition? 👇\nRodney's printable Christmas wrapping paper is on Etsy: search \"RodneyTheRaindrop Christmas\" 🎁",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-tt-2",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "kind": "Video",
+   "networks": [
+    "TikTok"
+   ],
+   "title": "Around the world",
+   "file": "tt-2-around-the-world.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - TikTok",
+   "thumb": "thumbs/tt-2-around-the-world.jpg",
+   "tiktok": "Where should Rodney go next? 🌍 Tell us in the comments! #rodneytheraindrop #kidsvideos #aroundtheworld #toddlerlearning #preschool"
+  },
+  {
+   "id": "w3-book1b",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Storybook: Book 1",
+   "file": "05-book-1.jpg",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/05-book-1.jpg",
+   "instagram": "Story time with Rodney 📖💧\nIn Book 1, Rodney rains down on Table Mountain and meets the animals who live there. Perfect for snuggly winter evenings.\nPaperback and Kindle on Amazon: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Story time with Rodney 📖💧\nIn Book 1, Rodney rains down on Table Mountain and meets the animals who live there. Perfect for snuggly winter evenings.\nOn Amazon: search \"Rodney Goes to Table Mountain\" 📦",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-uk",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Country spotlight: United Kingdom",
+   "file": "05-uk-pack.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-05-uk-pack.jpg",
+   "instagram": "Rodney's home from home: the UK! 🇬🇧☔\nRain, rivers, castles and Big Ben. Our UK activity pack is full of colouring, tracing and spotting fun for ages 2–6.\nOn Etsy: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Rodney's home from home: the UK! 🇬🇧☔\nRain, rivers, castles and Big Ben. Our UK activity pack is full of colouring, tracing and spotting fun for ages 2–6.\nFind it on Etsy: search \"RodneyTheRaindrop\" 🛍️",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-pb-3",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Personalised book: the digital version",
+   "file": "15-personalised-book.jpg",
+   "folder": "Rodney Shop → Pinterest → Batch 1",
+   "thumb": "thumbs/pin-15-personalised-book.jpg",
+   "instagram": "Still looking for something special? 🎁\nRodney's personalised storybook also comes as a digital book: ready straight away, to read on a tablet or print at home. Your child's name on every page ✨\nMake one: link in bio\n\n#rodneytheraindrop #christmasgiftsforkids #stockingfillers #toddlergifts #kidsbooks #earlyyears #ukmums #learningthroughplay",
+   "facebook": "Still looking for something special? 🎁\nRodney's personalised storybook also comes as a digital book: ready straight away, to read on a tablet or print at home. Your child's name on every page ✨\nMake one at rodneytheraindrop.com",
+   "note": "Facebook: plain website name only, no clickable link (2 link posts a month limit)."
+  },
+  {
+   "id": "w3-reel-c",
+   "date": "2026-12-05",
+   "time": "09:30",
+   "kind": "Reel",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Weekend activity idea",
+   "file": "reel-C-etsy-packs.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/reel-C-etsy-packs.jpg",
+   "instagram": "Cosy weekend at home? 🛋️\nPrint a Rodney activity pack and travel the world from the kitchen table: colouring, mazes, matching and counting.\nOn Etsy: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Cosy weekend at home? 🛋️\nPrint a Rodney activity pack and travel the world from the kitchen table: colouring, mazes, matching and counting.\nFind it on Etsy: search \"RodneyTheRaindrop\" 🛍️",
+   "note": "Use Create reel (not Create post) in Meta Business Suite. No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-tt-6",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "kind": "Video",
+   "networks": [
+    "TikTok"
+   ],
+   "title": "Goodnight, little star",
+   "file": "tt-6-goodnight.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - TikTok",
+   "thumb": "thumbs/tt-6-goodnight.jpg",
+   "tiktok": "Time to wind down 🌙 Goodnight from Rodney #rodneytheraindrop #bedtime #toddlerbedtime #kidsvideos #calmkids"
+  },
+  {
+   "id": "w3-bed",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Sunday sleepy time",
+   "file": "07-bedtime.jpg",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/07-bedtime.jpg",
+   "instagram": "Sleepy Sunday 😴🌙\nRodney's in his star pyjamas and ready for bed. What's the last thing your little one says before they fall asleep? 💙\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Sleepy Sunday 😴🌙\nRodney's in his star pyjamas and ready for bed. What's the last thing your little one says before they fall asleep? 💙",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-cbooks",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Stocking fillers: the colouring books",
+   "file": "08-colouring-books.jpg",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/08-colouring-books.jpg",
+   "instagram": "Stocking fillers sorted 🧦🖍️\nRodney's colouring books: animals from all around the world, with big friendly outlines for little hands.\nOn Amazon: link in bio\n\n#rodneytheraindrop #christmasgiftsforkids #stockingfillers #toddlergifts #kidsbooks #earlyyears #ukmums #learningthroughplay",
+   "facebook": "Stocking fillers sorted 🧦🖍️\nRodney's colouring books: animals from all around the world, with big friendly outlines for little hands.\nOn Amazon: search \"Rodney the Raindrop colouring book\" 📦",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-world",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Where in the world?",
+   "file": "03-around-the-world.jpg",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/03-around-the-world.jpg",
+   "instagram": "Rodney has visited lots of countries this year! 🌍\nCan your child spot which country each Rodney is dressed for? Tell us your best guess 👇\nPlay the free Rodney game: link in bio\n\n#rodneytheraindrop #toddleractivities #preschoolactivities #learningthroughplay #earlyyears #kidsbooks #homeschooluk #ukmums",
+   "facebook": "Rodney has visited lots of countries this year! 🌍\nCan your child spot which country each Rodney is dressed for? Tell us your best guess 👇\nPlay free: search \"Rodney the Raindrop\" 💧",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
+  },
+  {
+   "id": "w3-tt-3b",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "kind": "Video",
+   "networks": [
+    "TikTok"
+   ],
+   "title": "Table Mountain (again)",
+   "file": "tt-3-table-mountain.mp4",
+   "folder": "Rodney Shop → Social → Seed Posts - TikTok",
+   "thumb": "thumbs/tt-3-table-mountain.jpg",
+   "tiktok": "Rain on Table Mountain makes the waterfalls flow 💦⛰️ #rodneytheraindrop #watercycle #kidsvideos #toddlerlearning #science4kids"
+  },
+  {
+   "id": "w3-packs",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "kind": "Image",
+   "networks": [
+    "Instagram",
+    "Facebook"
+   ],
+   "title": "Christmas holiday activities",
+   "file": "06-activity-packs.jpg",
+   "folder": "Rodney Shop → Social → Seed Posts - Instagram & Facebook",
+   "thumb": "thumbs/06-activity-packs.jpg",
+   "instagram": "Christmas holidays are coming 🎄\nKeep little hands busy (and screens off for a bit) with Rodney's printable activity packs: one for every country Rodney visits.\nOn Etsy: link in bio\n\n#rodneytheraindrop #christmasgiftsforkids #stockingfillers #toddlergifts #kidsbooks #earlyyears #ukmums #learningthroughplay",
+   "facebook": "Christmas holidays are coming 🎄\nKeep little hands busy (and screens off for a bit) with Rodney's printable activity packs: one for every country Rodney visits.\nFind it on Etsy: search \"RodneyTheRaindrop\" 🛍️",
+   "note": "No links in Facebook captions: Facebook now allows only 2 link posts a month without Meta One."
   }
  ],
  "paused": {
